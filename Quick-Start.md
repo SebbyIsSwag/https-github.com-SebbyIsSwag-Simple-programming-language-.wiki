@@ -19,7 +19,7 @@ cd https-github.com-SebbyIsSwag-Simple-programming-language-
 
 ## Step 3: Exploring the IDE
 1. **Familiarize Yourself with the Interface**: The IDE consists of a code editor, a canvas for rendering, and control buttons for running and saving your code.
-2. Run examples in the other pages and see what happens. Get to know the code better. Start learning the functions.
+2. **Run examples**: Run examples from the other pages and see what happens. Get to know the code better. Start learning the functions.
 
 ## Step 4: Writing Your First Code
 1. **Enter Code**: In the code editor, write some simple commands, such as moving a sprite or changing its color.
