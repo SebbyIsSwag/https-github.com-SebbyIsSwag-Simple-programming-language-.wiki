@@ -66,16 +66,15 @@ Extend the functionality by defining your own functions.
 
 Example:
 // Define a custom movement function
-DefineFunction('CustomMove', function(sprite) {
-    Forward(sprite);
-    Rotate(sprite, 90);
+DefineFunction('CustomMove()', function(sprite) {
+    Forward();
+    Rotate(90);
 });
 
 // Use the custom function
-CustomMove(sprite);
+CustomMove();
 Tips for Success
 Start with simple examples and gradually increase complexity.
 Experiment with different combinations of functions.
-Use the console to debug and understand how your code affects the game environment.
 Remember to check back often, as we continue to add more examples and tutorials to help you master Simple Programming Language!
 
