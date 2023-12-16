@@ -1,1 +1,1 @@
-Welcome to the https-github.com-SebbyIsSwag-Simple-programming-language- wiki!
+Welcome to the https-github.com-SebbyIsSwag-Simple-programming-language- documentation!
