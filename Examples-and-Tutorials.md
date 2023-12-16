@@ -1,4 +1,3 @@
-`` psuedocode
 # Examples and Tutorials for Simple Programming Language
 
 This section contains practical examples and tutorials to help you understand and effectively use the Simple Programming Language for various game mechanics and programming concepts.
