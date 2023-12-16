@@ -1,3 +1,4 @@
+`` psuedocode
 # Examples and Tutorials for Simple Programming Language
 
 This section contains practical examples and tutorials to help you understand and effectively use the Simple Programming Language for various game mechanics and programming concepts.
@@ -25,12 +26,15 @@ Create a simple 'tag' game where one sprite chases others.
 
 Example:
 // Setup game environment
-DefineFunction('TagGame', function() {
-    // Game logic goes here
+DefineFunction('Tag()', function() {
+        PlayGameFunction()
+        reapeatUntil(it=false)
+              it = it?
+              attack();
 });
 
 // Call the game function
-PlayGameFunction('TagGame');
+Tag();
 Collision Detection and Response
 Handle collisions between sprites and respond accordingly.
 
