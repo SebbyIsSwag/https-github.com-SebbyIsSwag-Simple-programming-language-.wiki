@@ -8,15 +8,15 @@ This section contains practical examples and tutorials to help you understand an
 Learn how to move a sprite using basic movement functions.
 
 #### Example:
-`// If the sprite is 'it', move forward`
-`If(it?) {`
-    `Forward();`
-`}`
+// If the sprite is 'it', move forward
+If(it?) {
+    Forward();
+}
 
-`// Repeat moving forward 5 times`
-`Repeat(5) {`
-    `Forward();`
-`}`
+// Repeat moving forward 5 times
+Repeat(5) {
+    Forward();
+}
 
 
 Advanced Game Mechanics
