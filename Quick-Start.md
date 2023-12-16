@@ -7,6 +7,9 @@ Before you begin, ensure you have the following:
 - A modern web browser (e.g., Chrome, Firefox, Safari)
 - Basic understanding of HTML and JavaScript
 
+## Before: Seeing If You Like the Project
+1. **Go to the playground** You should see if you want to use the project.  How. Well, test if you want to use it by going to the playground which gives you a taste: sebbyisswag.github.io/https-github.com-SebbyIsSwag-Simple-programming-language- and test if you like it. If you like it,, continue!
+
 ## Step 1: Setting Up the Project
 1. **Clone the Repository**: Use the following command to clone the project to your local machine:
 git clone https://github.com/SebbyIsSwag/https-github.com-SebbyIsSwag-Simple-programming-language-.git
