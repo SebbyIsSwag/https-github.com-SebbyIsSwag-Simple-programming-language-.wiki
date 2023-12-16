@@ -51,3 +51,8 @@ If(sprite.x > 100) {
 Repeat(5) {
     FastForward(sprite);
 }
+Tips for Using Functions
+Pay attention to the syntax and parameters required for each function.
+Combine multiple functions to create complex behaviors and interactions.
+Experiment with different functions to learn how they affect the sprites and the environment.
+For more detailed examples and tutorials, visit our Examples and Tutorials page.
