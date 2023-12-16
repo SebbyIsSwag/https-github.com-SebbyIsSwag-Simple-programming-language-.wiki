@@ -17,6 +17,8 @@ Learn how to move a sprite using basic movement functions.
 `Repeat(5) {`
     `Forward();`
 `}`
+
+
 Advanced Game Mechanics
 Implementing 'Tag' Game Logic
 Create a simple 'tag' game where one sprite chases others.
