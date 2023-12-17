@@ -9,6 +9,8 @@ This page provides detailed information about each function available in [Your P
 - **`Right();`**: Rotates the sprite to the right.
 - **`Left();`**: Rotates the sprite to the left.
 - **`Rotate(degrees);`**: Rotates the sprite by a specified number of degrees.
+- **`x.position`**: Finds the x position of a sprite.
+- **`y.position`**: Finds the y position of a sprite.
 
 ## Control Structures
 - **`If(condition);`**: Executes the following block if the condition is true.
@@ -21,10 +23,23 @@ This page provides detailed information about each function available in [Your P
 - **`# + #;`**: Adds two values.
 - **`# - #;`**: Subtracts the second value from the first.
 - **`# == #;`**: Checks if two values are equal.
+- **`# < #`**: Is # smaller than #?
+- **`# > #`**: Is # larger than #?
+- **`# <= #`**: is # approximately smaller than #?
+- **`# >= #`**: is # approximately larger than #?
+- **`not(#)`**: If # is false, than not will return true.
+- **`# or #`**: If # and/or # is true, it will return true.
+- **`# and #`**: if both is true, it will return true.
+- **`# xor #`**: If one of the values is true, it will return true. If both are true, it will return false.
 
 ## Variable Manipulation
 - **`Variable = value;`**: Assigns a value to a variable.
 - **`Change Variable by value;`**: Increments a variable by the specified value.
+- **`list()`**: Finds an array or a variable.
+**`add#to#`**: Adds to an array or a variable.
+**`replace#with#`**: Replaces an item in an array or a letter in a variable.
+**`item#of#`**: Returns an item # in an array #, or a letter # in a variable #.
+**`indexof#in#`**: Returns the index of # in an array # or a letter # in a variable #.
 
 ## Game-Specific Functions
 - **`it?`**: Checks if the current sprite is 'it'.
