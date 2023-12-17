@@ -36,10 +36,10 @@ This page provides detailed information about each function available in [Your P
 - **`Variable = value;`**: Assigns a value to a variable.
 - **`Change Variable by value;`**: Increments a variable by the specified value.
 - **`list()`**: Finds an array or a variable.
-**`add#to#`**: Adds to an array or a variable.
-**`replace#with#`**: Replaces an item in an array or a letter in a variable.
-**`item#of#`**: Returns an item # in an array #, or a letter # in a variable #.
-**`indexof#in#`**: Returns the index of # in an array # or a letter # in a variable #.
+- **`add#to#`**: Adds to an array or a variable.
+- **`replace#with#`**: Replaces an item in an array or a letter in a variable.
+- **`item#of#`**: Returns an item # in an array #, or a letter # in a variable #.
+- **`indexof#in#`**: Returns the index of # in an array # or a letter # in a variable #.
 
 ## Game-Specific Functions
 - **`it?`**: Checks if the current sprite is 'it'.
